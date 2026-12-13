@@ -1,6 +1,6 @@
 cask "betterof" do
-  version "0.17.0"
-  sha256 "2e7da4dae5d440de1dc3d873694e54505b388adb536ea5c58033b124d66fecf2"
+  version "0.17.1"
+  sha256 "dafe1804c8bdf1ef099c54f3f3d5a90cc14fa4fc0e44eb0cf14e2b965ef01203"
 
   # The source repository is private, so release builds are mirrored to this tap's releases.
   url "https://github.com/Jaschenn/homebrew-tap/releases/download/betterof-v#{version}/betterOF-#{version}-macOS.zip"
@@ -29,10 +29,4 @@ cask "betterof" do
     "~/Library/Containers/com.betterof.app.widget",
     "~/Library/Preferences/com.betterof.app.plist",
   ]
-
-  caveats <<~EOS
-    betterOF is not notarized by Apple. If macOS blocks the first launch, allow it under
-    System Settings -> Privacy & Security, or run:
-      xattr -dr com.apple.quarantine "#{appdir}/BetterOF.app"
-  EOS
 end
