@@ -1,6 +1,6 @@
 cask "betterof" do
-  version "0.17.1"
-  sha256 "dafe1804c8bdf1ef099c54f3f3d5a90cc14fa4fc0e44eb0cf14e2b965ef01203"
+  version "0.18.0"
+  sha256 "f1e052f964f86e43f482f484fdd5dcb9d3350a7b4bdd8ba23c5a59317b8550f2"
 
   # The source repository is private, so release builds are mirrored to this tap's releases.
   url "https://github.com/Jaschenn/homebrew-tap/releases/download/betterof-v#{version}/betterOF-#{version}-macOS.zip"
